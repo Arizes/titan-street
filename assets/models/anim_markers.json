@@ -1,0 +1,86 @@
+{
+  "version": "1.0.0+rootMotion.Root",
+  "clips": {
+    "idle_street_lean": {
+      "name": "idle_street_lean",
+      "durationSec": 6,
+      "loop": true,
+      "rootDisplacementZ": 0,
+      "events": {
+        "leftSupportIntervals": [
+          [
+            0,
+            6
+          ]
+        ],
+        "rightSupportIntervals": [
+          [
+            0,
+            6
+          ]
+        ]
+      }
+    },
+    "step_and_reach_rooftop": {
+      "name": "step_and_reach_rooftop",
+      "durationSec": 6,
+      "loop": false,
+      "rootDisplacementZ": 4,
+      "events": {
+        "leftSupportIntervals": [
+          [
+            0,
+            2.72
+          ],
+          [
+            3.93,
+            6
+          ]
+        ],
+        "rightSupportIntervals": [
+          [
+            0,
+            0.85
+          ],
+          [
+            1.95,
+            4.58
+          ],
+          [
+            5.33,
+            6
+          ]
+        ],
+        "rightHeelContactSec": 1.95,
+        "rightLoadedSupportSec": 2.15,
+        "rightToeOffSec": 4.58,
+        "leftToeOffSec": 2.72,
+        "reachPrepSec": 2.48,
+        "reachCommitSec": 2.88,
+        "reachApexSec": 3.3,
+        "reachReleaseSec": 3.55,
+        "recoveryCompleteSec": 5.6
+      }
+    },
+    "recover_balance": {
+      "name": "recover_balance",
+      "durationSec": 3,
+      "loop": true,
+      "rootDisplacementZ": 0,
+      "events": {
+        "leftSupportIntervals": [
+          [
+            0,
+            3
+          ]
+        ],
+        "rightSupportIntervals": [
+          [
+            0,
+            3
+          ]
+        ]
+      }
+    }
+  }
+}
